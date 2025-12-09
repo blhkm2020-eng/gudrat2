@@ -1,0 +1,7 @@
+{
+  "name": "المساعد الذكي للقدرات مع المدرب فهد مريع",
+  "description": "An intelligent AI assistant designed to train high school students in Saudi Arabia for the General Aptitude Test (Qudurat). It generates original questions, analyzes modern test patterns, explains answers, and provides simulated exams with performance analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
